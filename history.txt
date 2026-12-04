@@ -1,0 +1,5 @@
+history 
+add: fox sketch png into source folder
+create branch call art/fox-new palette
+change colour fox sketch to green-commit
+change color fox sketch to white-commit
